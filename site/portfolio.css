@@ -19,3 +19,26 @@ figcaption{min-height:4.2rem;padding:.7rem 1.1rem 1rem;font-size:.84rem;color:#d
 .foot{border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding-block:3rem;gap:1rem}.foot-links{margin:0}.foot p{margin-top:.5rem}
 @media(max-width:760px){.hero{grid-template-columns:1fr;gap:1.8rem}.top{min-height:4.4rem}.lab{max-width:38rem}.section-head{align-items:start}.project{grid-template-columns:1fr}.project-art{min-height:0;max-height:14rem}.project-art svg{height:min(48vw,13.75rem)}}
 @media(max-width:420px){.top{gap:.4rem}.identity span{max-width:5rem;line-height:1.1}.top nav{gap:.58rem}.top nav a{font-size:.8rem}.source-line,.job{grid-template-columns:1fr}.source-line .text-link{justify-self:start}h1{font-size:clamp(3.1rem,13vw,3.75rem)}.lab-head{padding:.8rem}.lab-controls{padding:0 .6rem}}
+.lab-kicker{font-size:.74rem;line-height:1.2;font-weight:580;color:#acd4f1}
+.lab-head h2{font-size:1.22rem;line-height:1.15;margin-top:.25rem}
+.lab-tools{display:flex;gap:.5rem .7rem;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.lab-tools button{border:1px solid #58729a;background:transparent;color:#e3f0ff;font:inherit;font-size:.74rem;border-radius:.43rem;min-height:44px;padding:.38rem .65rem;cursor:pointer}
+.lab-tools button:hover{background:#2a4778}.lab-tools button:focus-visible{outline-color:#bfeaff}
+.lab-view{aspect-ratio:1.3;background:radial-gradient(ellipse at 50% 44%,#284777,#122340 82%);touch-action:pan-y}
+.lab-view.is-3d{cursor:grab}.lab-view.dragging{cursor:grabbing}
+.lab-view .static-plot{top:2%;height:90%}
+.view-caption,.orbit-hint{position:absolute;pointer-events:none;bottom:.65rem;font-size:.73rem;color:#bddbf5;background:#142745de;border:1px solid #4a658c;border-radius:.4rem;padding:.3rem .47rem}
+.view-caption{left:.75rem}.view-caption strong{color:white;margin-left:.32rem}.orbit-hint{right:.75rem}
+.lab-view:not(.is-3d):not(.stop-motion) .signal{animation:signal-flow 1.3s linear infinite}
+@keyframes signal-flow{from{stroke-dashoffset:22}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.lab-view .signal{animation:none!important}}
+.more-work{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+.work-card{min-width:0;background:white;border:1px solid var(--line);border-radius:1rem;overflow:hidden}
+.work-media{background:radial-gradient(ellipse at 50% 35%,#294b7e,#162c59);display:grid;place-items:center;height:clamp(9rem,20vw,13rem)}
+.neuro .work-media{background:radial-gradient(ellipse at center,#504a91,#232956 90%)}
+.work-media svg{display:block;width:min(100%,29rem);height:100%}
+.work-inner{padding:clamp(1.2rem,3vw,2rem)}
+.work-inner h3{font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.045em;margin:.2rem 0 .45rem;line-height:1.1}
+.work-inner p{color:var(--muted)}.work-inner summary{font-weight:690;min-height:44px;cursor:pointer;padding:.55rem 0;margin-top:.4rem}.work-inner details p{font-size:.94rem}
+@media(max-width:660px){.more-work{grid-template-columns:1fr}.lab-view{aspect-ratio:1.38}.lab-head{padding:.6rem .8rem}}
+@media(max-width:350px){.view-caption,.orbit-hint{font-size:.64rem}.lab-tools{gap:.32rem}}

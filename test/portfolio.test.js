@@ -24,3 +24,15 @@ test('links and career positioning match the public profiles', () => {
   assert.match(html,/working toward putting AI into real workflows/);
   assert.match(html,/Analyst Developer at FNZ/);
 });
+test('the new work is featured without a repository link for Site Payment Tracker', () => {
+  const ledger = html.match(/<article class="work-card ledger">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(ledger?.includes('Site Payment Tracker'));
+  assert.doesNotMatch(ledger,/<a\s/);
+  assert.match(html,/<h3>NeuroCoach<\/h3>/);
+  assert.doesNotMatch(html,/<h3>This portfolio<\/h3>/);
+});
+test('the Signal Room has a pause control and a static fallback', () => {
+  assert.match(html,/The Signal Room/);
+  assert.match(html,/id="motion" type="button" hidden/);
+  assert.match(html,/id="orbit-hint"/);
+});
