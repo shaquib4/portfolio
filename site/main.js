@@ -88,3 +88,48 @@ motion.addEventListener('change', () => {
   updateMotion();
   if (!paused) enable();
 });
+
+// Motion polish: scroll progress, reveal-on-scroll, pointer glow (desktop only)
+const progress = document.createElement('div');
+progress.className = 'scroll-progress';
+progress.setAttribute('aria-hidden', 'true');
+document.body.prepend(progress);
+const onScroll = () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  progress.style.setProperty('--scroll', max > 0 ? String(scrollY / max) : '0');
+};
+addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+const revealTargets = document.querySelectorAll(
+  '.proof-cell, .section-head, .work-card, .job, .direction, .stack-card, .foot > *'
+);
+if (!motion.matches && 'IntersectionObserver' in window) {
+  const revealer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        revealer.unobserve(entry.target);
+      }
+    }
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  revealTargets.forEach((el, i) => {
+    el.classList.add('reveal');
+    el.style.setProperty('--d', `${(i % 4) * 0.07}s`);
+    revealer.observe(el);
+  });
+}
+
+if (matchMedia('(hover: hover) and (pointer: fine)').matches && !motion.matches) {
+  addEventListener('pointermove', event => {
+    document.body.style.setProperty('--mx', `${(event.clientX / innerWidth) * 100}%`);
+    document.body.style.setProperty('--my', `${(event.clientY / innerHeight) * 100}%`);
+  }, { passive: true });
+  for (const card of document.querySelectorAll('.work-card')) {
+    card.addEventListener('pointermove', event => {
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--cx', `${event.clientX - r.left}px`);
+      card.style.setProperty('--cy', `${event.clientY - r.top}px`);
+    }, { passive: true });
+  }
+}
