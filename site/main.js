@@ -133,3 +133,27 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !motion.matches)
     }, { passive: true });
   }
 }
+
+// Auto-advance Signal Room until the visitor interacts
+let autoTimer;
+let userTouched = false;
+controls.addEventListener('pointerdown', () => { userTouched = true; clearInterval(autoTimer); }, { once: true });
+if (!motion.matches) {
+  autoTimer = setInterval(() => {
+    if (!userTouched && visible && !paused && !document.hidden) select((stage + 1) % steps.length);
+  }, 3600);
+}
+
+// Scrollspy: highlight current section in nav
+const navLinks = [...document.querySelectorAll('.top nav a[href^="#"]')];
+const spy = new IntersectionObserver(entries => {
+  for (const entry of entries) {
+    if (entry.isIntersecting) {
+      navLinks.forEach(a => a.toggleAttribute('aria-current', a.hash === `#${entry.target.id}`));
+    }
+  }
+}, { rootMargin: '-38% 0px -55% 0px' });
+for (const id of ['work', 'experience', 'stack', 'connect']) {
+  const el = document.getElementById(id);
+  if (el) spy.observe(el);
+}

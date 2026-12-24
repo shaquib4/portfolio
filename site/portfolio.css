@@ -71,3 +71,16 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 @media(hover:none){.work-card:hover,.stack-card:hover,.job-card:hover{transform:none}.work-card::before{display:none}}
 @media(max-width:760px){.reveal{transform:translateY(18px)}.intro>*{animation-duration:.65s}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.intro>*,.lab,.status-dot,.study-ring,.orbit-label{animation:none!important}html{scroll-behavior:auto}}
+
+/* Landing engagement: hero stack, marquee, outcomes, scrollspy */
+.hero-stack{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.35rem}
+.hero-stack span{font:650 .72rem ui-monospace,monospace;color:#b0ddd4;border:1px solid #325b5c;background:#18353688;border-radius:100px;padding:.28rem .65rem;transition:transform .2s,border-color .2s}
+.hero-stack span:hover{transform:translateY(-2px);border-color:var(--accent)}
+.outcome{color:#c6dfdb!important;font-size:.92rem;border-left:3px solid var(--accent);padding-left:.7rem}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:.85rem 0;margin-bottom:clamp(1rem,3vw,2rem);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:2.6rem;width:max-content;animation:marquee 26s linear infinite}
+.marquee-track span{font:700 .78rem ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.marquee-track span::after{content:"✦";color:var(--accent);margin-left:2.6rem}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.top nav a[aria-current]{color:var(--accent)}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
