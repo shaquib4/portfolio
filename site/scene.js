@@ -15,12 +15,12 @@ export function createScene(host, selected, onLost, onSelect, paused = false) {
   const group = new THREE.Group();
   group.rotation.set(.04,-.30,0);
   scene.add(group);
-  const level = new THREE.GridHelper(10,18,0x5579b0,0x395686);
+  const level = new THREE.GridHelper(10,18,0x5d9aab,0x2a5264);
   level.material.transparent = true;
   level.material.opacity = .45;
   level.position.y = -1.04;
   group.add(level);
-  const colors = [0x90d8ff,0xbdaaff,0x8af3db];
+  const colors = [0x8dd9f0,0xf4c98c,0x78ead1];
   const pos = [
     new THREE.Vector3(-2.55,-.04,.75),
     new THREE.Vector3(0,1.30,-.05),
@@ -56,7 +56,7 @@ export function createScene(host, selected, onLost, onSelect, paused = false) {
     orbit.rotation.set(.8,.5,i*.55);
     node.add(hit,edges,core,orbit);
     group.add(node);
-    const foot = new THREE.Mesh(baseGeo,new THREE.MeshBasicMaterial({color:0x243f69}));
+    const foot = new THREE.Mesh(baseGeo,new THREE.MeshBasicMaterial({color:0x173849}));
     foot.position.set(point.x,-.91,point.z);
     group.add(foot);
     const halo = new THREE.Mesh(ringGeo,new THREE.MeshBasicMaterial({color:colors[i],transparent:true,opacity:.55}));
@@ -76,7 +76,7 @@ export function createScene(host, selected, onLost, onSelect, paused = false) {
   ]);
   const trace = new THREE.Line(
     new THREE.BufferGeometry().setFromPoints(route.getPoints(80)),
-    new THREE.LineBasicMaterial({color:0x71dfff,transparent:true,opacity:.55})
+    new THREE.LineBasicMaterial({color:0x78ead1,transparent:true,opacity:.55})
   );
   group.add(trace);
   const dotGeo = new THREE.SphereGeometry(.083,12,8);
