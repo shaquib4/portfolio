@@ -149,11 +149,30 @@ const navLinks = [...document.querySelectorAll('.top nav a[href^="#"]')];
 const spy = new IntersectionObserver(entries => {
   for (const entry of entries) {
     if (entry.isIntersecting) {
-      navLinks.forEach(a => a.toggleAttribute('aria-current', a.hash === `#${entry.target.id}`));
+      navLinks.forEach(a => { if (a.hash === `#${entry.target.id}`) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
     }
   }
 }, { rootMargin: '-38% 0px -55% 0px' });
 for (const id of ['work', 'experience', 'stack', 'connect']) {
   const el = document.getElementById(id);
   if (el) spy.observe(el);
+}
+
+// Reveal fallback: never leave content hidden
+setTimeout(() => document.querySelectorAll('.reveal:not(.in)').forEach(el => {
+  const r = el.getBoundingClientRect();
+  if (r.top < innerHeight) el.classList.add('in');
+}), 1600);
+
+// Magnetic primary CTA (desktop, motion-safe)
+if (matchMedia('(hover: hover) and (pointer: fine)').matches && !motion.matches) {
+  for (const btn of document.querySelectorAll('.primary')) {
+    btn.addEventListener('pointermove', e => {
+      const r = btn.getBoundingClientRect();
+      const x = (e.clientX - r.left - r.width / 2) / r.width;
+      const y = (e.clientY - r.top - r.height / 2) / r.height;
+      btn.style.transform = `translate(${x * 7}px, ${y * 5 - 2}px)`;
+    }, { passive: true });
+    btn.addEventListener('pointerleave', () => { btn.style.transform = ''; });
+  }
 }
