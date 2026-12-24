@@ -21,3 +21,7 @@ Open the URL ending in `/portfolio/`. Vite builds to `dist/`, for the existing G
 ## Interaction
 
 The Signal Room’s Retrieve / Act / Verify demo is an illustrative workflow, not a live agent. It starts with an SVG diagram and loads Three.js only as the figure approaches the viewport. Reduced-motion, data-saving and browsers without WebGL 2 keep the lightweight diagram and step controls. Drag the 3D scene to orbit or select a node by clicking or tapping it. Native step buttons also work with touch and keyboard. A Pause motion control freezes the animation, and the scene stops rendering off-screen. The rest of the site does not require the canvas.
+
+## Motion and guided demo
+
+The redesigned layout includes CSS-rendered, explicitly illustrative project previews and a reading-progress indicator. One-time entry animations run only when a section enters view, never hide the content when JavaScript is unavailable, and respect reduced-motion preferences. The optional Run sequence button advances Retrieve → Act → Verify and stops at the end, if the browser becomes hidden, when the exhibit leaves view, or when another step is selected manually. The exhibit is illustrative, not connected to any actual agent or external data.

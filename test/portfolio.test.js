@@ -36,3 +36,10 @@ test('the Signal Room has a pause control and a static fallback', () => {
   assert.match(html,/id="motion" type="button" hidden/);
   assert.match(html,/id="orbit-hint"/);
 });
+
+test('the guided demo and reading progress enhance rather than replace content', () => {
+  assert.match(html, /id="run-sequence" type="button" hidden/);
+  assert.match(html, /class="reading-progress" aria-hidden="true"/);
+  const css = readFileSync(new URL('../site/portfolio.css',import.meta.url),'utf8');
+  assert.match(css,/prefers-reduced-motion:no-preference/);
+});
