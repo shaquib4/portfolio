@@ -22,7 +22,7 @@ test('links and career positioning match the public profiles', () => {
   assert.ok(html.includes('https://www.linkedin.com/in/mohd-shaquib-khan-7bb795202/'));
   assert.match(html,/forward-deployed AI roles/);
   assert.match(html,/working toward putting AI into real workflows/);
-  assert.match(html,/Open to AI engineering roles/);
+  assert.match(html,/Open to forward-deployed AI roles/);
 });
 test('the new work is featured without a repository link for Site Payment Tracker', () => {
   const ledger = html.match(/<article class="work-card ledger">([\s\S]*?)<\/article>/)?.[1];
