@@ -114,3 +114,36 @@ h2 em{background:linear-gradient(100deg,#78ead1,#7cc7ff);-webkit-background-clip
 .proof b{background:linear-gradient(100deg,#fff,#9fe8d8);-webkit-background-clip:text;background-clip:text;color:transparent}
 footer{background:linear-gradient(180deg,transparent,#78ead10a)}
 @media(prefers-reduced-motion:reduce){.hero::before,.primary::after{animation:none}}
+
+/* Theme toggle + light theme */
+.theme-toggle{display:grid;place-items:center;border:1px solid var(--line);width:44px;height:44px;flex:none;border-radius:50%;color:var(--sub);background:transparent;cursor:pointer;font-size:1.05rem;transition:transform .4s,border-color .3s,color .3s}
+.theme-toggle:hover{border-color:var(--accent);color:var(--accent);transform:rotate(40deg)}
+body,.top,.lab,.work-card,.job-card,.stack-card,.proof,.quiet,.direction{transition:background-color .45s,border-color .45s,color .45s}
+:root[data-theme=light]{color-scheme:light;--bg:#f4f7f5;--panel:#ffffff;--panel2:#eef4f1;--ink:#0c1f2a;--sub:#3d5566;--dim:#5b7484;--accent:#0a7d68;--line:#cfded9;--warm:#9a6a1f}
+:root[data-theme=light] body{background:radial-gradient(60rem 40rem at 85% -10%,#bfe6da88,transparent 60%),radial-gradient(50rem 36rem at -10% 30%,#cfe3f780,transparent 60%),var(--bg)}
+:root[data-theme=light] .top{background:#f4f7f5ea;border-bottom-color:#cfded9}
+:root[data-theme=light] .status{background:#dff2ec;border-color:#9fd4c5}
+:root[data-theme=light] .hero-name{color:#3d5566}
+:root[data-theme=light] h1 em,:root[data-theme=light] h2 em{background:linear-gradient(100deg,#0a7d68,#1668b4 55%,#6a4fc4);-webkit-background-clip:text;background-clip:text}
+:root[data-theme=light] .quiet{background:#ffffffa8}
+:root[data-theme=light] .primary{background:linear-gradient(100deg,#0a7d68,#128a9e);color:#fff;border-color:transparent}
+:root[data-theme=light] .lab{background:linear-gradient(150deg,#ffffff,#e8f1ee);border-color:#b9d2ca;box-shadow:0 28px 70px #0c2a3a22}
+:root[data-theme=light] .lab-head{border-bottom-color:#cfded9}
+:root[data-theme=light] .lab-tools button,:root[data-theme=light] .lab-controls button{background:#fff;border-color:#b9d2ca}
+:root[data-theme=light] .lab-controls button[aria-pressed=true]{background:#dff2ec;color:#075e4f;border-color:#0a7d68}
+:root[data-theme=light] figcaption{color:#3d5566}
+:root[data-theme=light] .proof{background:#ffffff}
+:root[data-theme=light] .work-card{background:linear-gradient(165deg,#ffffff,#edf4f1)}
+:root[data-theme=light] .work-media,:root[data-theme=light] .neuro-media,:root[data-theme=light] .ledger-media{background:radial-gradient(ellipse at 50% 30%,#d8ece5,#eef4f1)}
+:root[data-theme=light] .mock-shell{background:#ffffff;border-color:#b9d2ca;box-shadow:0 25px 50px #0c2a3a22}
+:root[data-theme=light] .study-ring{background:#e4f4ef}
+:root[data-theme=light] .orbit-label{background:#fff;border-color:#9fd4c5;color:#075e4f}
+:root[data-theme=light] .mock-pill{border-color:#b9d2ca;color:#2c4a5e}
+:root[data-theme=light] .job-card,:root[data-theme=light] .stack-card{background:#ffffff}
+:root[data-theme=light] .direction{background:#e4f4ef;border-color:#9fd4c5}
+:root[data-theme=light] .direction p:not(.eyebrow){color:#2c4a5e}
+:root[data-theme=light] .chips span{background:#dff2ec;border-color:#9fd4c5;color:#075e4f}
+:root[data-theme=light] .card,:root[data-theme=light] .job,:root[data-theme=light] .proof div{background:linear-gradient(160deg,#ffffffcc,#ffffff88);border-color:#cfded9}
+:root[data-theme=light] .section::before{-webkit-text-stroke-color:#0a7d6814}
+:root[data-theme=light] body::after{opacity:.025}
+:root[data-theme=light] .proof b{background:linear-gradient(100deg,#0c1f2a,#0a7d68);-webkit-background-clip:text;background-clip:text}

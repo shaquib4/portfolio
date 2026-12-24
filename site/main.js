@@ -176,3 +176,17 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !motion.matches)
     btn.addEventListener('pointerleave', () => { btn.style.transform = ''; });
   }
 }
+
+// Theme toggle (persisted)
+const themeBtn = document.getElementById('theme-toggle');
+function syncThemeBtn() {
+  const light = document.documentElement.dataset.theme === 'light';
+  if (themeBtn) { themeBtn.textContent = light ? '☾' : '☀'; themeBtn.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme'); }
+}
+syncThemeBtn();
+themeBtn?.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('theme', next); } catch {}
+  syncThemeBtn();
+});
