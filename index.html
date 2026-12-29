@@ -1,62 +1,52 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shaquib Khan — Applied AI &amp; Backend Engineer</title>
-<meta name="description" content="Shaquib Khan, software engineer in India. Applied AI, backend systems and a learning companion called NeuroCoach. Explore interactive projects and experience at FNZ and TCS.">
-<meta property="og:title" content="Shaquib Khan — Applied AI &amp; Backend Engineer">
-<meta property="og:description" content="Explore a recall exercise, trace a payment approval and see how I build software.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://shaquib4.github.io/portfolio/cover.jpg">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intelligentz — Custom websites, apps and AI tools</title>
+<meta name="description" content="We build websites that take bookings, apps that manage orders and AI tools that answer customer questions. Try our demos and tell us what you need.">
+<meta name="theme-color" content="#0b2921">
+<meta property="og:title" content="Intelligentz — Websites, apps and AI tools for your business">
+<meta property="og:description" content="Try a booking demo, explore our products and ask for a project quote.">
+<meta property="og:image" content="https://shaquib4.github.io/portfolio/studio.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://shaquib4.github.io/portfolio/">
-<link rel="icon" href="site/k.svg">
-<link rel="stylesheet" href="site/folio.css">
-<script type="module" src="site/folio.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shaquib Khan","jobTitle":"Software Engineer, Backend and Applied AI","url":"https://shaquib4.github.io/portfolio/","sameAs":["https://github.com/shaquib4","https://www.linkedin.com/in/mohd-shaquib-khan-7bb795202/"],"knowsAbout":["Java","Spring Boot",".NET","React","MCP","RAG","LangGraph","Agentic workflows"]}</script>
-</head>
-<body id="top">
-<a href="#main" class="skip">Skip to content</a>
-<header><a class="brand" href="#top" aria-label="Shaquib Khan home">SK<span>.</span></a>
-<nav><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#connect">Contact</a></nav>
-<div class="right"><button id="theme" aria-label="Toggle dark mode" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="8"/><path d="M10 2a8 8 0 0 0 0 16Z" fill="currentColor"/></svg></button><a class="resume" href="Shaquib-Khan-Resume.pdf" target="_blank" rel="noopener">Résumé <i><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></i></a></div></header>
-<main id="main">
-<section class="hero">
-<div class="bio">
-<div class="mono available"><b></b> Open to work <span>/</span> India · Remote</div>
-<h1>Shaquib Khan<span>.</span></h1>
-<h2>Applied AI <em>&amp;</em> backend engineer</h2>
-<p>I’ve spent 3+ years building fintech and healthcare software at <strong>FNZ</strong> and <strong>TCS</strong>. Now I’m building <a href="#work">NeuroCoach</a> to help students remember what they study.</p>
-<div class="links"><a class="primary" href="#work">View projects <i>↓</i></a><a href="https://github.com/shaquib4">GitHub <i><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></i></a><a href="https://www.linkedin.com/in/mohd-shaquib-khan-7bb795202/">LinkedIn <i><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></i></a></div>
-</div>
-<figure><div class="art"><canvas width="1200" height="1000" aria-label="Interactive blue field made of interwoven curves. Drag horizontally or use arrow keys to rotate." tabindex="0"></canvas></div>
-<figcaption class="mono"><span>Fig. 01 &nbsp; / &nbsp; <span id="formname">Trefoil</span></span><button id="change" aria-label="Change mathematical shape">Change shape ↻</button></figcaption></figure>
-</section>
-<section id="work" class="block"><div class="sectionhead"><h2>Selected projects<span>.</span></h2><span class="mono">01 — 03</span></div>
-<article>
-<div class="copy"><div class="mono"><span>01</span> / Applied AI · In development</div><h3>NeuroCoach</h3>
-<p>I wanted a better test of what I remembered after a lecture. NeuroCoach turns study notes into questions, asks learners to explain an idea from memory and checks their answer against the source.</p>
-<details><summary>Design decisions</summary><p>The proposed retrieval step finds a short passage before generating a question. The same passage gives the learner a way to check the explanation. This demo uses three hand-written cards and runs entirely in the browser.</p></details></div>
-<div class="visual brain"><div class="demo"><div class="demohead"><b>◉ &nbsp;NeuroCoach</b><span id="count">01 / 03</span></div><div class="tracks"><b></b></div><div aria-live="polite"><small id="label">Active recall · AI systems</small><p id="question">Why retrieve a source passage before asking a model to answer?</p></div><button id="reveal">Reveal answer →</button></div></div>
-</article>
-<article>
-<div class="copy"><div class="mono"><span>02</span> / Construction · In production</div><h3>Site Payment Tracker</h3><p>On a construction site, the request, approval and receipt can end up in three different places. I built a shared ledger that keeps the full history of each expense together.</p>
-<details><summary>Implementation</summary><p>A React client talks to a .NET API backed by Entity Framework Core and PostgreSQL. JWT authentication and role checks control who can review a request. The example here uses sample data.</p></details></div>
-<div class="visual ledger"><div class="demo"><div class="demohead"><b>Site ledger</b><small>Sample request</small></div><h4>Construction materials</h4><p id="expense" aria-live="polite">Requested · Evidence attached</p><button id="approve">Approve sample →</button></div></div>
-</article>
-<article>
-<div class="copy"><div class="mono"><span>03</span> / Android · Public client</div><h3>Localze</h3>
-<p>I built an Android storefront where people can find nearby shops, browse products and place an order. Shop owners can manage their store and give staff access.</p>
-<a class="source" href="https://github.com/shaquib4/Localzes">Explore the Kotlin source <i><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></i></a></div>
-<div class="visual map"><svg viewBox="0 0 500 300" aria-hidden="true"><path d="M0 0L500 300M130 0V300M300 0V300M0 130H500M0 238H500M400 0L280 300" fill="none" stroke="#fff" stroke-width="14"/><path d="M72 238H300V130H408" stroke="#1446ea" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 10" fill="none"/><circle cx="72" cy="238" r="12" fill="#1446ea" stroke="white" stroke-width="5"/><path d="M408 130q-30-32-30-49a30 30 0 0 1 60 0q0 17-30 49" fill="#1446ea"/><circle cx="408" cy="81" r="11" fill="white"/></svg><b>Localze</b></div></article>
-<a class="lab" href="signal.html"><span class="mono">Interactive lab</span><strong>Explore an agent workflow</strong><i><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></i></a>
-</section>
-<section class="block" id="experience"><div class="sectionhead"><h2>Experience<span>.</span></h2><a href="Shaquib-Khan-Resume.pdf" download>Download résumé ↓</a></div>
-<div class="job"><div class="mono">2026</div><div><h3>FNZ</h3>Analyst Developer</div><p>I worked on fintech software from requirements through release and production support, using React, TypeScript, .NET and SQL Server.</p></div>
-<div class="job"><div class="mono">2023 — 2026</div><div><h3>TCS</h3>Software Engineering</div><p>I built Spring Boot APIs and React interfaces for healthcare teams, worked on retrieval across documents and SQL, and supported deployment and monitoring.</p></div>
-<details id="stack"><summary>Engineering toolkit</summary><p>Backend · Java, Spring Boot, C#, .NET, Python<br>Applied AI · RAG, MCP, LangGraph<br>Interfaces · React, TypeScript, Kotlin<br>Delivery · PostgreSQL, SQL Server, Azure DevOps, CI/CD</p></details>
-</section>
-</main>
-<footer id="connect"><div class="mono">Contact / India · IST</div><h2>Let’s <em>talk.</em></h2><p>I'm interested in forward-deployed AI and backend engineering roles.</p><div class="links"><a class="primary" href="https://www.linkedin.com/in/mohd-shaquib-khan-7bb795202/">Connect on LinkedIn <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a><a href="https://github.com/shaquib4">GitHub <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a><a href="#top">Top ↑</a></div></footer>
+<link rel="icon" href="./site/studio.svg"><link rel="stylesheet" href="./site/studio.css"><script type="module" src="./site/studio.js"></script>
+</head><body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="forest"><header class="wrap"><a href="#top" class="brand"><img alt="" width="35" height="35" src="./site/studio.svg">Intelligentz</a>
+<nav><a href="#services">Services</a><a href="#work">Our products</a><a href="#process">How it works</a></nav><a class="pill" href="#contact">Get a quote <span>↗</span></a></header></div>
+<main id="main"><div class="forest"><div class="wrap hero">
+<div><h1>We build websites,<br>apps and <em>AI tools.</em></h1>
+<p>Let customers book appointments, place orders and get answers online. We design, build and launch the software that makes it happen.</p>
+<div class="actions"><a class="pill lime" href="#contact">Tell us your idea <span>↗</span></a><a href="#work">See our products ↓</a></div></div>
+<section class="example" aria-label="Interactive booking example">
+<div class="panel"><div class="head"><strong><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 0v24M0 12h24M3 3l18 18M3 21 21 3" stroke="currentColor" stroke-width="4"/></svg> Bloom Studio</strong><small>Booking demo</small></div>
+<h2>Book a haircut</h2><p>Tomorrow · 45 minutes</p>
+<div class="slots" aria-label="Choose a time" role="group"><button aria-pressed="true">10:00 AM</button><button aria-pressed="false">1:30 PM</button><button aria-pressed="false">4:00 PM</button></div>
+<button id="book">Try booking a slot →</button></div>
+<div class="notice" role="status"><span class="check">✓</span><div><strong id="headline">Reminder preview</strong><p id="time">Your haircut is tomorrow at 10:00 AM.</p></div></div>
+</section></div></div>
+<section class="wrap block" id="services"><small>Our services</small><h2>What do you need?</h2>
+<div class="grid">
+<article><b>01</b><h3>A business website</h3><p>Show your services, take bookings and collect enquiries while your business is closed.</p></article>
+<article><b>02</b><h3>A mobile or web app</h3><p>Give customers a place to order and your team a way to track deliveries, stock or payments.</p></article>
+<article><b>03</b><h3>An AI assistant</h3><p>Answer common questions using your price list and policies. Pass unusual requests to your team.</p></article>
+<article><b>04</b><h3>Less manual work</h3><p>Turn incoming forms into customer records, send reminders and prepare daily reports.</p></article>
+<article><b>05</b><h3>Reels and short videos</h3><p>Show how a product works with a short script, AI visuals, narration and captions.</p></article>
+<article><b>06</b><h3>A game for your brand</h3><p>Give visitors a word puzzle, quiz or quick browser game they can share with friends.</p></article>
+</div></section>
+<section class="products" id="work"><div class="wrap block"><small>Our products</small><h2>See what we’ve built.</h2>
+<div class="product"><div><small>Construction · Working example</small><h3>Site Payment Tracker</h3><p>Follow a site expense from the first request to the final payment. Managers can see who approved a purchase and whether it’s been paid.</p></div>
+<div class="widget"><small>Sample expense · No money moves</small><h4>Building materials</h4><p id="progress" aria-live="polite">1 of 3 · Receipt attached. Awaiting approval.</p><button id="pay">Approve sample expense →</button></div></div>
+<div class="product"><div><small>Education · In development</small><h3>NeuroCoach</h3><p>Students turn study notes into short quizzes. Try this sample card and check your answer from memory.</p></div>
+<div class="widget"><small>Practice card · Geography</small><h4>Why do we have seasons?</h4><p id="explain" aria-live="polite">Think of your answer before you reveal it.</p><button id="recall">Reveal answer →</button></div></div>
+<div class="product"><div><small>Entertainment · Live website</small><h3>RankByFans</h3><p>Fans can vote daily for their favourites. Creators and companies can also buy clearly labelled placement on the public leaderboard.</p></div>
+<div class="widget rank"><div class="bars" aria-hidden="true"><b>2</b><b>1</b><b>3</b></div><a href="https://rankbyfans.com/" target="_blank" rel="noopener">Visit RankByFans ↗</a></div></div>
+</div></section>
+<section class="block wrap" id="process"><small>How it works</small><h2>From idea to launch.</h2><div class="grid">
+<article><b>01</b><h3>Tell us the problem</h3><p>Describe what takes up your time or what customers struggle with. We’ll suggest a solution, cost and timeline.</p></article>
+<article><b>02</b><h3>Try a first version</h3><p>After you approve the plan, we build a working example. You try it and tell us what needs to change.</p></article>
+<article><b>03</b><h3>Go live</h3><p>We test the agreed features, launch your project and show your team how to use it.</p></article></div></section>
+</main><footer class="forest" id="contact"><div class="wrap block"><small>Get a quote</small><h2>What would you like <em>to build?</em></h2><p>Tell us about your business, what you need and when you need it. A few sentences are enough.</p>
+<div class="actions"><a class="pill lime" href="mailto:khanshaquib21@gmail.com?subject=Intelligentz%20project%20enquiry&amp;body=Our%20business%3A%20%0AWhat%20we%20need%3A%20%0ATarget%20date%3A%20">Email our team ↗</a><button id="copy">Copy email address</button></div><p id="message" role="status"></p>
+<div class="bottom">© Intelligentz <a href="#top">Back to top ↑</a></div></div></footer>
 </body></html>
